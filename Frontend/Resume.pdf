@@ -1,0 +1,535 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Raunak Jha \055 Resume)
+/Author (Raunak Jha)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R ]
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057raunakjha\0553026a121a)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 145.875 759.7988 328.1835 770.2988 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057jhacoding)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 335.2827 759.7988 449.4006 770.2988 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057raunak\055ai\055portfolio\056vercel\056app)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 507.836 452.1738 550.2756 463.1738 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057jhacoding\057coding\055agent)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 521.6452 361.8538 550.2756 372.8538 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057mental\055health\055predictor\0551\055c3kk\056onrender\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 507.836 260.4938 550.2756 271.4938 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/Length 11740
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 20 Tf 24 TL ET
+0 0 0 rg
+BT 1 0 0 1 241.5078 785.1898 Tm (Raunak Jha) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+0 0 0 rg
+BT 1 0 0 1 155.6799 773.9988 Tm (Gurugram, Haryana, India | +91 98703 48012 | jharaunak564@gmail.com) Tj T* ET
+BT /F1 8.7 Tf 10.44 TL ET
+.09 .3 .8 rg
+BT 1 0 0 1 145.875 762.2988 Tm (LinkedIn: linkedin.com/in/raunakjha-3026a121a) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 328.1835 762.2988 Tm ( | ) Tj T* ET
+.09 .3 .8 rg
+BT 1 0 0 1 335.2827 762.2988 Tm (GitHub: github.com/jhacoding) Tj T* ET
+.09 .3 .8 RG
+.5 w
+n 145.875 760.6988 m 328.1835 760.6988 l S
+n 335.2827 760.6988 m 449.4006 760.6988 l S
+0 0 0 rg
+BT /F2 10.2 Tf 12.24 TL ET
+BT 1 0 0 1 45 743.9038 Tm (SUMMARY) Tj T* ET
+0 0 0 RG
+.7 w
+n 45 741.5898 m 550.2756 741.5898 l S
+q
+1 0 0 1 45 681.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 9.2 Tf 11.04 TL (B.Tech Computer Science student \(graduating 2028\) seeking a software engineering role. Built and deployed two full-stack) Tj T* (Python applications end-to-end \(FastAPI REST backends, JavaScript frontend, CI-based auto-deploys\), including an) Tj T* (LLM-powered app with a caching layer to cut redundant calls and latency. Experience writing readable, maintainable code) Tj T* (and debugging production issues, plus internships in web development and data analysis with cross-functional remote) Tj T* (teams. Comfortable integrating LLMs into real product flows.) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT /F2 10.2 Tf 12.24 TL ET
+BT 1 0 0 1 45 667.3038 Tm (EDUCATION) Tj T* ET
+0 0 0 RG
+.7 w
+n 45 664.9898 m 550.2756 664.9898 l S
+q
+1 0 0 1 45 638.5098 cm
+q
+BT 1 0 0 1 0 12.88 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (B.Tech, Computer Science | Dr. A.P.J. Abdul Kalam Technical University,) Tj  T* (Greater Noida, UP) Tj T* ET
+Q
+Q
+BT /F1 9.2 Tf 11.04 TL ET
+0 0 0 rg
+BT 1 0 0 1 501.1752 652.0338 Tm (2024 - 2028) Tj T* ET
+q
+1 0 0 1 45 627.4698 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.84 Tm /F2 9.2 Tf 11.04 TL (Class XII \(CBSE\) | MM Public School | 89%) Tj T* ET
+Q
+Q
+BT /F1 9.2 Tf 11.04 TL ET
+0 0 0 rg
+BT 1 0 0 1 529.8148 629.9538 Tm (2024) Tj T* ET
+q
+1 0 0 1 45 616.4298 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.84 Tm /F2 9.2 Tf 11.04 TL (Class X \(CBSE\) | MM Public School | 94%) Tj T* ET
+Q
+Q
+BT /F1 9.2 Tf 11.04 TL ET
+0 0 0 rg
+BT 1 0 0 1 529.8148 618.9138 Tm (2022) Tj T* ET
+0 0 0 rg
+BT /F2 10.2 Tf 12.24 TL ET
+BT 1 0 0 1 45 601.7438 Tm (TECHNICAL SKILLS) Tj T* ET
+0 0 0 RG
+.7 w
+n 45 599.4298 m 550.2756 599.4298 l S
+q
+1 0 0 1 45 583.9898 cm
+q
+BT 1 0 0 1 0 1.84 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (Languages:) Tj /F1 9.2 Tf ( Python, Java, C, JavaScript, HTML, CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 561.9098 cm
+q
+BT 1 0 0 1 0 12.88 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (CS Fundamentals:) Tj /F1 9.2 Tf ( Data Structures & Algorithms \(basics\), Object-Oriented Programming, Complexity Analysis, Problem) Tj T* (Solving) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 539.8298 cm
+q
+BT 1 0 0 1 0 12.88 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (Backend & Web:) Tj /F1 9.2 Tf ( FastAPI, REST APIs, Web Services, Pydantic Schema Validation, CORS, Caching, Responsive Web) Tj T* (Development, Debugging & Troubleshooting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 528.7898 cm
+q
+BT 1 0 0 1 0 1.84 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (Deployment & Tools:) Tj /F1 9.2 Tf ( Git, CI-Based Auto-Deploy, Render, Vercel, Environment & Secrets Management, Agile) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 506.7098 cm
+q
+BT 1 0 0 1 0 12.88 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (AI / LLM:) Tj /F1 9.2 Tf ( Generative AI / LLMs, LLM API Integration \(Groq\), LLM Tool Calling, Schema-Constrained LLM Extraction, RAG,) Tj T* (Prompt Engineering, Agentic AI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 484.6298 cm
+q
+BT 1 0 0 1 0 12.88 Tm -0.065543 Tw 11.04 TL /F2 9.2 Tf 0 0 0 rg (Data & ML:) Tj /F1 9.2 Tf ( Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Data Cleaning, EDA, Feature Engineering, Model Evaluation,) Tj T* 0 Tw (Data Leakage Prevention) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT /F2 10.2 Tf 12.24 TL ET
+BT 1 0 0 1 45 469.9438 Tm (PROJECTS) Tj T* ET
+0 0 0 RG
+.7 w
+n 45 467.6298 m 550.2756 467.6298 l S
+q
+1 0 0 1 45 452.1898 cm
+q
+BT 1 0 0 1 0 1.84 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (AI-Powered Portfolio Chatbot ) Tj /F1 8.6 Tf (| Python, FastAPI, Groq LLM API, JavaScript, pypdf) Tj T* ET
+Q
+Q
+.09 .3 .8 rg
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 507.836 454.6738 Tm (Live demo) Tj T* ET
+.09 .3 .8 RG
+.5 w
+n 507.836 453.0738 m 550.2756 453.0738 l S
+q
+1 0 0 1 45 430.1098 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Built and deployed a multi-service full-stack app: FastAPI REST backend on Render and JavaScript frontend on Vercel,) Tj T* (connected over a CORS-enabled API.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 408.0298 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Designed a pipeline that turns unstructured resume PDFs \(pypdf\) into structured data using schema-constrained LLM) Tj T* (extraction, with answers grounded only in that data to reduce hallucination.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 385.9498 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Optimized performance with a caching layer that processes data once per server instance, eliminating redundant LLM) Tj T* (calls and reducing latency.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 374.9098 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Managed API secrets with environment variables and set up CI-based auto-deploys through Git.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 361.8698 cm
+q
+BT 1 0 0 1 0 1.84 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (Bug-Fixing Coding Agent ) Tj /F1 8.6 Tf (| Python, Groq LLM API, Tool Calling, uv, Git) Tj T* ET
+Q
+Q
+.09 .3 .8 rg
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 521.6452 364.3538 Tm (GitHub) Tj T* ET
+.09 .3 .8 RG
+.5 w
+n 521.6452 362.7538 m 550.2756 362.7538 l S
+q
+1 0 0 1 45 339.7898 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Built a CLI coding agent from scratch in Python \(no agent framework\) where an LLM on Groq fixes simple bugs described) Tj T* (in plain English in C, C++, Java and Python code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 317.7098 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Implemented LLM tool calling with four tools \(file search, in-file line search, file read, line replace\), logging every tool call) Tj T* (step by step and limiting file access to the chosen file or folder.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 295.6298 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Added a verify-and-retry loop: language-specific syntax checks, user confirmation, feedback to the LLM, a 4-attempt limit,) Tj T* (and automatic restore of original files on failure.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 273.5498 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Handled real API issues \(rate limits, malformed and repeated tool calls\) and kept the API key out of Git using .env and) Tj T* (.gitignore.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 260.5098 cm
+q
+BT 1 0 0 1 0 1.84 Tm 11.04 TL /F2 9.2 Tf 0 0 0 rg (Mental Health Score Predictor ) Tj /F1 8.6 Tf (| Python, FastAPI, Pydantic, Scikit-learn, Pandas, NumPy) Tj T* ET
+Q
+Q
+.09 .3 .8 rg
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 507.836 262.9938 Tm (Live demo) Tj T* ET
+.09 .3 .8 RG
+.5 w
+n 507.836 261.3938 m 550.2756 261.3938 l S
+q
+1 0 0 1 45 238.4298 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Built and deployed a full-stack application on Render with a FastAPI backend that validates all incoming requests with) Tj T* (Pydantic schemas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 227.3898 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Designed preprocessing and training pipelines that prevent data leakage, giving reliable performance on unseen data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 216.3498 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Handled data cleaning, EDA, and feature engineering; built, evaluated, and tuned models to predict mental health scores.) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT /F2 10.2 Tf 12.24 TL ET
+BT 1 0 0 1 45 201.6638 Tm (EXPERIENCE) Tj T* ET
+0 0 0 RG
+.7 w
+n 45 199.3498 m 550.2756 199.3498 l S
+q
+1 0 0 1 45 183.9098 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.84 Tm /F2 9.2 Tf 11.04 TL (Web Developer Intern | 1Stop.ai \(Remote\)) Tj T* ET
+Q
+Q
+BT /F1 9.2 Tf 11.04 TL ET
+0 0 0 rg
+BT 1 0 0 1 463.3356 186.3938 Tm (Sep 2025 - Nov 2025) Tj T* ET
+q
+1 0 0 1 45 172.8698 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Developed responsive, cross-device web applications using HTML, CSS, and JavaScript.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 150.7898 cm
+q
+BT 1 0 0 1 2 12.88 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 12.88 Tm /F1 9.2 Tf 11.04 TL (Collaborated with designers and engineers in a remote agile team to ship UI/UX improvements that met accessibility) Tj T* (standards.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 139.7498 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Debugged and troubleshot code issues to maintain site functionality and reliability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 126.7098 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.84 Tm /F2 9.2 Tf 11.04 TL (Data Analyst Intern | Brainwork TechnoSolutions Pvt. Ltd.) Tj T* ET
+Q
+Q
+BT /F1 9.2 Tf 11.04 TL ET
+0 0 0 rg
+BT 1 0 0 1 459.7568 129.1938 Tm (June 2026 - July 2026) Tj T* ET
+q
+1 0 0 1 45 115.6698 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Performed exploratory data analysis and feature engineering to surface patterns and insights on data analysis projects.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 104.6298 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Built predictive models and delivered all assigned work on time in a fast-paced environment.) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT /F2 10.2 Tf 12.24 TL ET
+BT 1 0 0 1 45 89.94376 Tm (CERTIFICATIONS) Tj T* ET
+0 0 0 RG
+.7 w
+n 45 87.62976 m 550.2756 87.62976 l S
+q
+1 0 0 1 45 72.18976 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 1.84 Tm 11.04 TL /F1 9.2 Tf 0 0 0 rg (AI & Public Speaking Intern - Teachwell Professional Studies Institute Pvt. Ltd., August 2026 \(1-week program\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 61.14976 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Oracle Certified Foundations Associate - Agentic AI, Oracle University, September 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 50.10976 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 1.84 Tm 11.04 TL /F1 9.2 Tf 0 0 0 rg (IBM SkillsBuild Data Analytics with AI Internship Program - IBM, AICTE & BharatCares, September 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 39.06976 cm
+q
+BT 1 0 0 1 2 1.84 Tm /F1 9.2 Tf 11.04 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 1.84 Tm /F1 9.2 Tf 11.04 TL (Introduction to MS Excel - Microsoft, October 2026) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.276 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 9.2 Tf
+11.04 TL
+ET
+BT
+1 0 0 1 47 29.86 Tm
+<7f> Tj
+T*
+ET
+BT
+1 0 0 1 56 29.86 Tm
+(Problem Solving \050Basic\051 Skill Certification \055 HackerRank\054 December 2026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000107 00000 n 
+0000000166 00000 n 
+0000000215 00000 n 
+0000000492 00000 n 
+0000000707 00000 n 
+0000000902 00000 n 
+0000001112 00000 n 
+0000001326 00000 n 
+0000001555 00000 n 
+0000013349 00000 n 
+0000013457 00000 n 
+0000013565 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+13678
+%%EOF
